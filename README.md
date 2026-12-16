@@ -1,8 +1,5 @@
 # 📊 TP Statistique sous R — Sujet 5 : Étude des traitements sur la croissance des plantes
 
-[![Application Shiny](https://shields.io)](https://shinyapps.io)
-[![Langage R](https://shields.io)](https://r-project.org)
-
 **Équipe :** Camelea ARIRI, Ihssane BOUJADI, Maha EL OUADGHIRI, Oumaima EL IDRISSI *(FST Settat — MST MSD & MTE)*
 
 Ce dépôt contient l'ensemble des scripts d'analyse statistique, des visualisations, du rapport d'équipe et de l'application web interactive **R Shiny** réalisés dans le cadre du **TP de Statistique sous R (Sujet 5)** sur les jeux de données `PlantGrowth` et `chickwts`.
@@ -27,7 +24,7 @@ Ce dépôt contient l'ensemble des scripts d'analyse statistique, des visualisat
 
 ## 🚀 Exécution en local
 ```bash
-git clone https://github.com/1camelea/tp-statistique-R.git
+git clone https://github.com
 cd tp-statistique-R
 Rscript -e 'shiny::runApp("app/app.R", launch.browser=TRUE)'
 ```
