@@ -15,12 +15,12 @@ Ce dépôt contient l'ensemble des scripts d'analyse statistique, des visualisat
 
 ## 👥 Répartition des tâches de l'équipe
 
-| Membre | Fichier Script | Fichier Rapport | Périmètre d'analyse |
-| :--- | :--- | :--- | :--- |
-| **Camelea ARIRI** | `R/lot_camelea.R` | `rapport/partie_camelea.md` | Statistiques descriptives (A1), valeurs aberrantes (A2), lois & LGN, ANOVA à un facteur (A4) |
-| **Ihssane BOUJADI** | `R/lot_ihssane.R` | `rapport/partie_ihssane.md` | Modèle normal, variance ($1/n$ vs $1/(n-1)$) et tests Student / Welch |
-| **Maha EL OUADGHIRI** | `R/lot_maha.R` | `rapport/partie_maha.md` | Estimation par noyau, fonction de répartition empirique (ECDF) et bande DKW |
-| **Oumaima EL IDRISSI** | `R/lot_oumaima.R` | `rapport/partie_oumaima.md` | Analyse des résidus, test non-paramétrique de Kruskal-Wallis et synthèse |
+| Membre | Fichier script | Questions |
+|---|---|---|
+| Camelea ARIRI | `R/lot_camelea.R` | I.1, I.2, I.3, III.3 : descriptif, valeurs aberrantes, lois, F à la main |
+| Oumaima EL IDRISSI | `R/lot_X.R` | II.1, II.2, III.1 : EMV, EQM, IC, variance `1/n` vs `1/(n-1)`, Student/Welch |
+| Maha EL OUADGHIRI | `R/lot_Y.R` | II.3, II.4, II.5 : noyau, ECDF, bande DKW, quantiles |
+| Ihssane BOUJADI | `R/lot_Z.R` | III.2, III.4, III.5 : ANOVA, niveau réel, Kruskal-Wallis |
 
 ## 🚀 Exécution en local
 ```bash
