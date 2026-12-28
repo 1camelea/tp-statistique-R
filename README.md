@@ -5,7 +5,7 @@
 Ce dépôt contient l'ensemble des scripts d'analyse statistique, des visualisations, du rapport d'équipe et de l'application web interactive **R Shiny** réalisés dans le cadre du **TP de Statistique sous R (Sujet 5)** sur les jeux de données `PlantGrowth` et `chickwts`.
 
 ## 🌐 Application Web Interactive (Démo en ligne)
-* **Lien public :** ([https://shinyapps.io](https://camelea.shinyapps.io/tp-statistique-sujet5/))
+* **Lien public :** [https://shinyapps.io](https://camelea.shinyapps.io/tp-statistique-sujet5/)
 
 ## 📁 Structure du dépôt
 * `app/app.R` : Application interactive R Shiny
